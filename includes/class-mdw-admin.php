@@ -7,10 +7,14 @@
 
 defined( 'ABSPATH' ) || exit;
 
+require_once MDWheel_PATH . 'includes/class-mdw-admin-ui.php';
+
 /**
  * Admin controller.
  */
 class MDWheel_Admin {
+
+	use MDWheel_Admin_UI;
 
 	/**
 	 * Capability required for every screen and action.
@@ -323,3 +327,4 @@ class MDWheel_Admin {
 			esc_html( $messages[ $notice ][1] )
 		);
 	}
+}
