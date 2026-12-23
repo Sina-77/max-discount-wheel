@@ -1,16 +1,20 @@
 <?php
 /**
- * Admin settings screens and participants UI.
+ * Admin settings screens (general, wheel and coupon tabs).
  *
  * @package MaxDiscountWheel
  */
 
 defined( 'ABSPATH' ) || exit;
 
+require_once MDWheel_PATH . 'includes/class-mdw-admin-screens.php';
+
 /**
  * Rendering methods shared with MDWheel_Admin.
  */
 trait MDWheel_Admin_UI {
+
+	use MDWheel_Admin_Screens;
 
 	/**
 	 * Renders the settings screen.
@@ -333,3 +337,4 @@ trait MDWheel_Admin_UI {
 		</table>
 		<?php
 	}
+}
