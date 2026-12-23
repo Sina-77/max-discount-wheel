@@ -1,0 +1,819 @@
+# Copyright (C) 2026 Max Discount Wheel
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Max Discount Wheel 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/max-discount-wheel/\n"
+"POT-Creation-Date: 2026-12-22 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: max-discount-wheel\n"
+#: includes/class-mdw-admin.php:52
+#: includes/class-mdw-admin.php:359
+#: includes/class-mdw-privacy.php:41
+msgid "گردونه تخفیف مکس"
+msgstr ""
+
+#: includes/class-mdw-admin.php:53
+msgid "گردونه تخفیف"
+msgstr ""
+
+#: includes/class-mdw-admin.php:61
+#: includes/class-mdw-admin.php:62
+#: includes/class-mdw-admin.php:939
+msgid "شرکت‌کنندگان گردونه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:90
+msgid "این بخش حذف شود؟"
+msgstr ""
+
+#: includes/class-mdw-admin.php:91
+msgid "حداکثر ۱۲ بخش می‌توانید اضافه کنید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:92
+msgid "مجموع وزن"
+msgstr ""
+
+#: includes/class-mdw-admin.php:130
+msgid "شما اجازه تغییر این تنظیمات را ندارید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:171
+msgid "شما اجازه انجام این کار را ندارید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:211
+msgid "شما اجازه خروجی گرفتن از شرکت‌کنندگان را ندارید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:243
+#: includes/class-mdw-admin.php:344
+#: includes/class-mdw-admin.php:367
+#: includes/class-mdw-admin.php:786
+#: includes/class-mdw-admin.php:890
+#: includes/class-mdw-entries-table.php:39
+#: includes/class-mdw-privacy.php:127
+msgid "ایمیل"
+msgstr ""
+
+#: includes/class-mdw-admin.php:244
+#: includes/class-mdw-admin.php:891
+#: includes/class-mdw-entries-table.php:40
+msgid "کوپن"
+msgstr ""
+
+#: includes/class-mdw-admin.php:245
+#: includes/class-mdw-entries-table.php:41
+msgid "بخش"
+msgstr ""
+
+#: includes/class-mdw-admin.php:246
+#: includes/class-mdw-admin.php:892
+#: includes/class-mdw-entries-table.php:42
+#: includes/class-mdw-privacy.php:139
+msgid "نتیجه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:247
+#: includes/class-mdw-privacy.php:143
+msgid "تخفیف"
+msgstr ""
+
+#: includes/class-mdw-admin.php:248
+#: includes/class-mdw-entries-table.php:43
+msgid "مصرف‌شده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:249
+#: includes/class-mdw-admin.php:893
+#: includes/class-mdw-entries-table.php:44
+#: includes/class-mdw-privacy.php:151
+msgid "تاریخ (UTC)"
+msgstr ""
+
+#: includes/class-mdw-admin.php:272
+#: includes/class-mdw-admin.php:904
+#: includes/class-mdw-entries-table.php:158
+#: includes/class-mdw-privacy.php:140
+msgid "برنده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:272
+#: includes/class-mdw-admin.php:904
+#: includes/class-mdw-entries-table.php:159
+#: includes/class-mdw-privacy.php:140
+msgid "بدون جایزه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:274
+#: includes/class-mdw-entries-table.php:162
+#: includes/class-mdw-privacy.php:148
+msgid "بله"
+msgstr ""
+
+#: includes/class-mdw-admin.php:274
+#: includes/class-mdw-entries-table.php:163
+#: includes/class-mdw-privacy.php:148
+msgid "خیر"
+msgstr ""
+
+#: includes/class-mdw-admin.php:306
+msgid "تنظیمات ذخیره شد."
+msgstr ""
+
+#: includes/class-mdw-admin.php:307
+msgid "ایمیل تست به %s ارسال شد."
+msgstr ""
+
+#: includes/class-mdw-admin.php:308
+msgid "ایمیل تست ارسال نشد. لطفاً پیکربندی ایمیل وردپرس را بررسی کنید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:309
+msgid "لطفاً برای ایمیل تست یک آدرس ایمیل معتبر وارد کنید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:310
+msgid "ایمیل کوپن دوباره ارسال شد."
+msgstr ""
+
+#: includes/class-mdw-admin.php:311
+msgid "ایمیل کوپن ارسال نشد."
+msgstr ""
+
+#: includes/class-mdw-admin.php:312
+msgid "این شرکت‌کننده کوپنی برای ارسال ندارد."
+msgstr ""
+
+#: includes/class-mdw-admin.php:313
+msgid "کوپن اصلی دیگر در ووکامرس وجود ندارد."
+msgstr ""
+
+#: includes/class-mdw-admin.php:340
+#: includes/class-mdw-admin.php:422
+msgid "عمومی"
+msgstr ""
+
+#: includes/class-mdw-admin.php:341
+#: includes/class-mdw-admin.php:478
+msgid "بخش‌های گردونه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:342
+#: includes/class-mdw-admin.php:589
+msgid "کوپن‌ها"
+msgstr ""
+
+#: includes/class-mdw-admin.php:343
+#: includes/class-mdw-admin.php:667
+msgid "نمایش"
+msgstr ""
+
+#: includes/class-mdw-admin.php:345
+#: includes/class-mdw-admin.php:864
+msgid "آمار"
+msgstr ""
+
+#: includes/class-mdw-admin.php:366
+msgid "چرخش"
+msgstr ""
+
+#: includes/class-mdw-admin.php:368
+msgid "کوپن ساخته‌شده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:369
+msgid "کوپن مصرف‌شده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:370
+msgid "مشاهده شرکت‌کنندگان"
+msgstr ""
+
+#: includes/class-mdw-admin.php:404
+msgid "ذخیره تنظیمات"
+msgstr ""
+
+#: includes/class-mdw-admin.php:406
+msgid "ذخیره و ارسال ایمیل تست"
+msgstr ""
+
+#: includes/class-mdw-admin.php:426
+msgid "وضعیت گردونه تخفیف"
+msgstr ""
+
+#: includes/class-mdw-admin.php:431
+msgid "فعال کردن گردونه تخفیف در فروشگاه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:432
+msgid "در حالت غیرفعال، گردونه اصلاً بارگذاری نمی‌شود و درخواست‌های جدید AJAX رد می‌شوند."
+msgstr ""
+
+#: includes/class-mdw-admin.php:438
+msgid "رفتار گردونه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:441
+msgid "نتیجه هر چرخش در سرور تعیین می‌شود. چرخش‌های برنده یک کوپن واقعی ووکامرس می‌سازند، شرکت‌کننده را ذخیره می‌کنند و کد را ایمیل می‌نمایند. گردونه فقط بخش بصری نتیجه است."
+msgstr ""
+
+#: includes/class-mdw-admin.php:446
+msgid "حذف افزونه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:451
+msgid "حذف همه داده‌های افزونه هنگام حذف افزونه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:452
+msgid "جدول شرکت‌کنندگان و همه تنظیمات پاک می‌شود. کوپن‌های ساخته‌شده در ووکامرس باقی می‌مانند. برای نگه داشتن داده‌ها این گزینه را خاموش بگذارید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:480
+msgid "تا ۱۲ بخش اضافه کنید. نوع بخش تعیین می‌کند برنده چه چیزی بگیرد: درصد تخفیف، مبلغ ثابت یا بدون جایزه. وزن‌ها فقط انتخاب جایزه در گروه برنده یا بازنده را مشخص می‌کنند."
+msgstr ""
+
+#: includes/class-mdw-admin.php:488
+msgid "برچسب"
+msgstr ""
+
+#: includes/class-mdw-admin.php:489
+msgid "نوع"
+msgstr ""
+
+#: includes/class-mdw-admin.php:490
+msgid "مقدار"
+msgstr ""
+
+#: includes/class-mdw-admin.php:491
+msgid "رنگ"
+msgstr ""
+
+#: includes/class-mdw-admin.php:492
+msgid "وزن شانس"
+msgstr ""
+
+#: includes/class-mdw-admin.php:493
+msgid "حذف"
+msgstr ""
+
+#: includes/class-mdw-admin.php:502
+#: includes/class-mdw-admin.php:566
+msgid "درصدی"
+msgstr ""
+
+#: includes/class-mdw-admin.php:503
+#: includes/class-mdw-admin.php:567
+msgid "مبلغ ثابت"
+msgstr ""
+
+#: includes/class-mdw-admin.php:504
+#: includes/class-mdw-admin.php:568
+msgid "بدون جایزه (پوچ)"
+msgstr ""
+
+#: includes/class-mdw-admin.php:510
+#: includes/class-mdw-admin.php:574
+msgid "حذف بخش"
+msgstr ""
+
+#: includes/class-mdw-admin.php:517
+msgid "+ افزودن بخش"
+msgstr ""
+
+#: includes/class-mdw-admin.php:524
+msgid "مجموع وزن: %s"
+msgstr ""
+
+#: includes/class-mdw-admin.php:534
+msgid "پیش‌نمایش (پس از ذخیره به‌روز می‌شود)"
+msgstr ""
+
+#: includes/class-mdw-admin.php:541
+msgid "(بدون جایزه)"
+msgstr ""
+
+#: includes/class-mdw-admin.php:551
+msgid "احتمال کلی برد"
+msgstr ""
+
+#: includes/class-mdw-admin.php:555
+msgid "احتمال اینکه یک چرخش برنده باشد. چرخش بازنده روی بخش پوچ می‌نشیند و کوپنی ساخته نمی‌شود. نگه داشتن حداقل یک بخش پوچ توصیه می‌شود؛ اگر گردونه هیچ بخش پوچی نداشته باشد، همه چرخش‌ها برنده می‌شوند."
+msgstr ""
+
+#: includes/class-mdw-admin.php:593
+msgid "پیشوند کد"
+msgstr ""
+
+#: includes/class-mdw-admin.php:596
+msgid "پیش از بخش تصادفی قرار می‌گیرد، مثلاً MAX-AB12CD. برای کد بدون پیشوند خالی بگذارید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:600
+msgid "طول بخش تصادفی کد"
+msgstr ""
+
+#: includes/class-mdw-admin.php:607
+msgid "بین ۴ تا ۲۰ کاراکتر. مثال: %s"
+msgstr ""
+
+#: includes/class-mdw-admin.php:615
+msgid "اعتبار (روز)"
+msgstr ""
+
+#: includes/class-mdw-admin.php:618
+msgid "تاریخ انقضای کوپن. برای کوپن بدون تاریخ انقضا ۰ بگذارید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:622
+msgid "حداقل مبلغ سبد"
+msgstr ""
+
+#: includes/class-mdw-admin.php:625
+msgid "حداقل مبلغ سفارش برای استفاده از کوپن، به واحد پول فروشگاه. برای بدون حداقل، ۰ بگذارید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:629
+msgid "محدودیت‌ها"
+msgstr ""
+
+#: includes/class-mdw-admin.php:634
+msgid "کوپن یک‌بار مصرف"
+msgstr ""
+
+#: includes/class-mdw-admin.php:635
+msgid "یک‌بار استفاده در کل و یک‌بار برای هر مشتری."
+msgstr ""
+
+#: includes/class-mdw-admin.php:639
+msgid "محدود کردن کوپن به ایمیل شرکت‌کننده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:640
+msgid "فقط سفارش‌هایی که با همین ایمیل ثبت شوند می‌توانند از این کوپن استفاده کنند."
+msgstr ""
+
+#: includes/class-mdw-admin.php:656
+msgid "نمایش خودکار پس از تأخیر"
+msgstr ""
+
+#: includes/class-mdw-admin.php:657
+msgid "نمایش هنگام قصد خروج بازدیدکننده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:658
+msgid "دکمه شناور"
+msgstr ""
+
+#: includes/class-mdw-admin.php:662
+msgid "رنگ اصلی"
+msgstr ""
+
+#: includes/class-mdw-admin.php:663
+msgid "رنگ تأکید (نشانگر و دکمه‌ها)"
+msgstr ""
+
+#: includes/class-mdw-admin.php:664
+msgid "رنگ متن روی گردونه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:671
+msgid "نحوه باز شدن گردونه"
+msgstr ""
+
+#: includes/class-mdw-admin.php:681
+msgid "تأخیر (ثانیه)"
+msgstr ""
+
+#: includes/class-mdw-admin.php:684
+msgid "فقط در حالت تأخیر زمانی استفاده می‌شود. حالت قصد خروج تأخیر کوتاه خودش را دارد."
+msgstr ""
+
+#: includes/class-mdw-admin.php:688
+msgid "آدرس لوگو"
+msgstr ""
+
+#: includes/class-mdw-admin.php:691
+msgid "اختیاری. آدرس تصویر را از کتابخانه رسانه بچسبانید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:695
+msgid "عنوان"
+msgstr ""
+
+#: includes/class-mdw-admin.php:699
+msgid "توضیح"
+msgstr ""
+
+#: includes/class-mdw-admin.php:703
+msgid "متن دکمه چرخاندن"
+msgstr ""
+
+#: includes/class-mdw-admin.php:707
+msgid "پیام برد"
+msgstr ""
+
+#: includes/class-mdw-admin.php:710
+msgid "پلیس‌هولدرها: {amount} و {label}."
+msgstr ""
+
+#: includes/class-mdw-admin.php:714
+msgid "پیام باخت"
+msgstr ""
+
+#: includes/class-mdw-admin.php:717
+msgid "پلیس‌هولدر: {label}."
+msgstr ""
+
+#: includes/class-mdw-admin.php:721
+msgid "پیام چرخش تکراری"
+msgstr ""
+
+#: includes/class-mdw-admin.php:725
+msgid "یادداشت حریم خصوصی ایمیل"
+msgstr ""
+
+#: includes/class-mdw-admin.php:729
+msgid "رنگ‌ها"
+msgstr ""
+
+#: includes/class-mdw-admin.php:740
+msgid "شفافیت پرده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:746
+msgid "تنظیمات نمایش"
+msgstr ""
+
+#: includes/class-mdw-admin.php:751
+msgid "فقط یک‌بار نمایش به هر بازدیدکننده (کوکی)"
+msgstr ""
+
+#: includes/class-mdw-admin.php:752
+msgid "کوکی مانع باز شدن دوباره گردونه پس از نمایش می‌شود."
+msgstr ""
+
+#: includes/class-mdw-admin.php:756
+msgid "عمر کوکی (روز)"
+msgstr ""
+
+#: includes/class-mdw-admin.php:762
+msgid "غیرفعال کردن گردونه در موبایل"
+msgstr ""
+
+#: includes/class-mdw-admin.php:766
+msgid "پنهان کردن در صفحه سبد خرید و تسویه حساب"
+msgstr ""
+
+#: includes/class-mdw-admin.php:782
+msgid "ایمیل کوپن"
+msgstr ""
+
+#: includes/class-mdw-admin.php:791
+msgid "ارسال کوپن با ایمیل به برنده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:792
+msgid "ایمیل بلافاصله پس از ساخت کوپن ارسال می‌شود."
+msgstr ""
+
+#: includes/class-mdw-admin.php:798
+msgid "موضوع"
+msgstr ""
+
+#: includes/class-mdw-admin.php:802
+msgid "متن پیام"
+msgstr ""
+
+#: includes/class-mdw-admin.php:806
+msgid "پلیس‌هولدرهای موجود:"
+msgstr ""
+
+#: includes/class-mdw-admin.php:812
+msgid "نام فرستنده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:818
+msgid "ایمیل فرستنده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:821
+msgid "برای استفاده از فرستنده پیش‌فرض وردپرس خالی بگذارید."
+msgstr ""
+
+#: includes/class-mdw-admin.php:825
+msgid "ایمیل گیرنده تست"
+msgstr ""
+
+#: includes/class-mdw-admin.php:828
+msgid "با دکمه «ذخیره و ارسال ایمیل تست» یک پیش‌نمایش با کد کوپن نمونه ارسال می‌شود."
+msgstr ""
+
+#: includes/class-mdw-admin.php:847
+msgid "چرخش‌ها"
+msgstr ""
+
+#: includes/class-mdw-admin.php:851
+msgid "ایمیل‌های جمع‌آوری‌شده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:855
+msgid "کوپن‌های ساخته‌شده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:859
+msgid "کوپن‌های مصرف‌شده"
+msgstr ""
+
+#: includes/class-mdw-admin.php:879
+msgid "سهم چرخش‌های منجر به ساخت کوپن: %s٪"
+msgstr ""
+
+#: includes/class-mdw-admin.php:885
+msgid "آخرین شرکت‌کنندگان"
+msgstr ""
+
+#: includes/class-mdw-admin.php:898
+msgid "هنوز هیچ چرخشی ثبت نشده است."
+msgstr ""
+
+#: includes/class-mdw-admin.php:913
+msgid "باز کردن لیست کامل شرکت‌کنندگان"
+msgstr ""
+
+#: includes/class-mdw-admin.php:946
+msgid "جستجوی شرکت‌کنندگان"
+msgstr ""
+
+#: includes/class-mdw-admin.php:953
+msgid "خروجی CSV"
+msgstr ""
+
+#: includes/class-mdw-ajax.php:38
+msgid "نشست شما منقضی شده است. لطفاً صفحه را دوباره بارگذاری کنید و تلاش کنید."
+msgstr ""
+
+#: includes/class-mdw-ajax.php:46
+msgid "گردونه تخفیف در حال حاضر غیرفعال است."
+msgstr ""
+
+#: includes/class-mdw-ajax.php:50
+msgid "فروشگاه در حال حاضر در دسترس نیست."
+msgstr ""
+
+#: includes/class-mdw-ajax.php:56
+msgid "درخواست شما پردازش نشد."
+msgstr ""
+
+#: includes/class-mdw-ajax.php:61
+#: includes/class-mdw-frontend.php:110
+msgid "لطفاً یک آدرس ایمیل معتبر وارد کنید."
+msgstr ""
+
+#: includes/class-mdw-ajax.php:99
+msgid "متأسفیم، کوپن ساخته نشد. لطفاً با فروشگاه تماس بگیرید."
+msgstr ""
+
+#: includes/class-mdw-ajax.php:144
+msgid "کوپن ساخته شد اما ارسال ایمیل به %s ممکن نشد. لطفاً کد زیر را کپی کنید."
+msgstr ""
+
+#: includes/class-mdw-ajax.php:180
+msgid "هیچ بخشی برای گردونه تنظیم نشده است."
+msgstr ""
+
+#: includes/class-mdw-ajax.php:239
+msgid "تعداد چرخش از اتصال شما زیاد بوده است. لطفاً چند دقیقه دیگر دوباره تلاش کنید."
+msgstr ""
+
+#: includes/class-mdw-ajax.php:246
+msgid "لطفاً کمی صبر کنید و سپس با این ایمیل دوباره بچرخانید."
+msgstr ""
+
+#: includes/class-mdw-coupon.php:25
+msgid "ووکامرس فعال نیست."
+msgstr ""
+
+#: includes/class-mdw-coupon.php:33
+msgid "مقدار تخفیف معتبر نیست."
+msgstr ""
+
+#: includes/class-mdw-coupon.php:77
+msgid "کوپن ساخته‌شده توسط %2$s برای %1$s پس از چرخاندن گردونه تخفیف."
+msgstr ""
+
+#: includes/class-mdw-coupon.php:86
+#: includes/class-mdw-coupon.php:90
+msgid "کوپن ساخته نشد."
+msgstr ""
+
+#: includes/class-mdw-coupon.php:133
+msgid "کد کوپن یکتا تولید نشد. لطفاً دوباره تلاش کنید."
+msgstr ""
+
+#: includes/class-mdw-entries-table.php:45
+msgid "عملیات"
+msgstr ""
+
+#: includes/class-mdw-entries-table.php:67
+msgid "هنوز شرکت‌کننده‌ای وجود ندارد. پس از چرخاندن گردونه توسط بازدیدکنندگان، اینجا نمایش داده می‌شوند."
+msgstr ""
+
+#: includes/class-mdw-entries-table.php:182
+msgid "ارسال مجدد ایمیل"
+msgstr ""
+
+#: includes/class-mdw-frontend.php:107
+#: templates/wheel.php:36
+msgid "بستن"
+msgstr ""
+
+#: includes/class-mdw-frontend.php:108
+msgid "در حال چرخش…"
+msgstr ""
+
+#: includes/class-mdw-frontend.php:111
+msgid "مشکلی پیش آمد. لطفاً دوباره تلاش کنید."
+msgstr ""
+
+#: includes/class-mdw-frontend.php:112
+#: templates/wheel.php:80
+msgid "کپی کد"
+msgstr ""
+
+#: includes/class-mdw-frontend.php:113
+msgid "کپی شد!"
+msgstr ""
+
+#: includes/class-mdw-frontend.php:114
+msgid "کپی نشد؛ لطفاً کد را دستی انتخاب کنید."
+msgstr ""
+
+#: includes/class-mdw-frontend.php:115
+#: templates/wheel.php:78
+msgid "کد کوپن شما"
+msgstr ""
+
+#: includes/class-mdw-frontend.php:117
+msgid "معتبر تا %s"
+msgstr ""
+
+#: includes/class-mdw-frontend.php:118
+#: includes/class-mdw-mailer.php:140
+msgid "بدون تاریخ انقضا"
+msgstr ""
+
+#: includes/class-mdw-frontend.php:119
+msgid "کوپن به ایمیل شما نیز ارسال شد."
+msgstr ""
+
+#: includes/class-mdw-frontend.php:120
+msgid "خطای ارتباط. لطفاً دوباره تلاش کنید."
+msgstr ""
+
+#: includes/class-mdw-plugin.php:122
+msgid "گردونه تخفیف مکس برای کار به ووکامرس نصب‌شده و فعال نیاز دارد. تا فعال شدن ووکامرس، گردونه تخفیف نمایش داده نمی‌شود."
+msgstr ""
+
+#: includes/class-mdw-privacy.php:42
+msgid "وقتی بازدیدکننده گردونه تخفیف را می‌چرخاند، افزونه آدرس ایمیل را می‌گیرد و نتیجه چرخش را ذخیره می‌کند. از این داده‌ها برای ساخت و ارسال کوپن، جلوگیری از سوءاستفاده و نمایش عملکرد کمپین به مدیر فروشگاه استفاده می‌شود. افزونه این داده‌ها را به سرورهای بیرونی نمی‌فرستد. ایمیل‌های کوپن از طریق تنظیمات ایمیل همین سایت وردپرس ارسال می‌شوند."
+msgstr ""
+
+#: includes/class-mdw-privacy.php:43
+msgid "افزونه آدرس ایمیل، بخش انتخاب‌شده گردونه، نتیجه، کد و مقدار تخفیف کوپن، وضعیت مصرف کوپن، تاریخ و ساعت به وقت UTC، هش یک‌طرفه و نمک‌دار آدرس IP و مرورگر (user agent) کاربر را ذخیره می‌کند. این داده‌ها در یک جدول اختصاصی در پایگاه‌داده همین سایت نگهداری می‌شوند."
+msgstr ""
+
+#: includes/class-mdw-privacy.php:44
+msgid "این اطلاعات تا زمانی که مدیر فروشگاه آن‌ها را حذف کند، بازدیدکننده درخواست پاک کردن داده‌هایش را بدهد، یا افزونه با گزینه «حذف همه داده‌های افزونه» حذف شود، نگهداری می‌شوند. کوپن‌هایی که قبلاً در ووکامرس ساخته شده‌اند بخشی از سوابق فروشگاه هستند و همراه با اطلاعات گردونه حذف نمی‌شوند."
+msgstr ""
+
+#: includes/class-mdw-privacy.php:45
+msgid "اگر گزینه «فقط یک‌بار نمایش به هر بازدیدکننده» فعال باشد، مرورگر کوکی‌ای به نام mdwheel_seen را برای تعداد روز تنظیم‌شده ذخیره می‌کند. این کوکی فقط به یاد می‌آورد که گردونه نمایش داده شده و هیچ داده شخصی‌ای ندارد."
+msgstr ""
+
+#: includes/class-mdw-privacy.php:46
+msgid "مدیران فروشگاه می‌توانند با ابزارهای داده شخصی وردپرس در بخش «ابزارها ← صادرات داده‌های شخصی» و «حذف داده‌های شخصی» اطلاعات یک ایمیل را خروجی بگیرند یا پاک کنند."
+msgstr ""
+
+#: includes/class-mdw-privacy.php:59
+#: includes/class-mdw-privacy.php:74
+msgid "اطلاعات گردونه تخفیف مکس"
+msgstr ""
+
+#: includes/class-mdw-privacy.php:123
+msgid "اطلاعات شرکت‌کنندگان گردونه تخفیف"
+msgstr ""
+
+#: includes/class-mdw-privacy.php:131
+msgid "کد کوپن"
+msgstr ""
+
+#: includes/class-mdw-privacy.php:135
+msgid "بخش گردونه"
+msgstr ""
+
+#: includes/class-mdw-privacy.php:147
+msgid "استفاده از کوپن"
+msgstr ""
+
+#: includes/class-mdw-privacy.php:155
+msgid "هش آدرس IP"
+msgstr ""
+
+#: includes/class-mdw-privacy.php:159
+msgid "مرورگر"
+msgstr ""
+
+#: includes/class-mdw-privacy.php:210
+msgid "%d مورد از شرکت‌کنندگان گردونه حذف شد."
+msgid_plural "%d مورد از شرکت‌کنندگان گردونه حذف شد."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-mdw-privacy.php:213
+msgid "کوپن‌هایی که قبلاً در ووکامرس ساخته شده‌اند بخشی از سوابق فروشگاه هستند و حذف نشدند."
+msgstr ""
+
+#: includes/class-mdw-settings.php:35
+msgid "۱۰٪ تخفیف"
+msgstr ""
+
+#: includes/class-mdw-settings.php:42
+msgid "۱۵٪ تخفیف"
+msgstr ""
+
+#: includes/class-mdw-settings.php:49
+msgid "۵٪ تخفیف"
+msgstr ""
+
+#: includes/class-mdw-settings.php:56
+msgid "۲۰ دلار تخفیف"
+msgstr ""
+
+#: includes/class-mdw-settings.php:63
+msgid "۲۵٪ تخفیف"
+msgstr ""
+
+#: includes/class-mdw-settings.php:70
+msgid "دوباره تلاش کن"
+msgstr ""
+
+#: includes/class-mdw-settings.php:77
+msgid "دفعه بعد"
+msgstr ""
+
+#: includes/class-mdw-settings.php:113
+msgid "گردونه را بچرخان و برنده تخفیف شو!"
+msgstr ""
+
+#: includes/class-mdw-settings.php:114
+msgid "ایمیل خود را وارد کنید، گردونه را بچرخانید و کد کوپن را فوراً دریافت کنید."
+msgstr ""
+
+#: includes/class-mdw-settings.php:115
+msgid "چرخاندن گردونه"
+msgstr ""
+
+#: includes/class-mdw-settings.php:116
+msgid "تبریک! شما {amount} تخفیف بردید."
+msgstr ""
+
+#: includes/class-mdw-settings.php:117
+msgid "نزدیک بود! این بار جایزه‌ای نبود. ممنون که بازی کردید."
+msgstr ""
+
+#: includes/class-mdw-settings.php:118
+msgid "شما قبلاً گردونه را چرخانده‌اید. به‌زودی سر بزنید!"
+msgstr ""
+
+#: includes/class-mdw-settings.php:119
+msgid "از ایمیل شما فقط برای ارسال این کوپن استفاده می‌کنیم. هرگز ایمیل تبلیغاتی ناخواسته نمی‌فرستیم."
+msgstr ""
+
+#: includes/class-mdw-settings.php:131
+msgid "کوپن {store_name} شما: {coupon}"
+msgstr ""
+
+#: includes/class-mdw-settings.php:132
+msgid "سلام،\n\nاز اینکه گردونه {store_name} را چرخاندید سپاسگزاریم!\n\nکد کوپن شما: {coupon}\nمقدار تخفیف: {amount}\nاعتبار: {expiry_days} روز (تا {expiry_date}).\n\nبرای استفاده در تسویه حساب: {site_url}\n\nبه امید دیدار!"
+msgstr ""
+
+#: templates/wheel.php:53
+msgid "گردونه جایزه"
+msgstr ""
+
+#: templates/wheel.php:63
+msgid "آدرس ایمیل"
+msgstr ""
+
+#: templates/wheel.php:64
+msgid "you@example.com"
+msgstr ""
+
+#: templates/wheel.php:66
+msgid "این فیلد را خالی بگذارید"
+msgstr ""
